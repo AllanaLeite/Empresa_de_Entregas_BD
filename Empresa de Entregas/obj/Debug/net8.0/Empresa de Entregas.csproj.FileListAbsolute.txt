@@ -1,0 +1,4 @@
+C:\Users\allan\source\repos\Empresa de Entregas\Empresa de Entregas\obj\Debug\net8.0\Empresa de Entregas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\allan\source\repos\Empresa de Entregas\Empresa de Entregas\obj\Debug\net8.0\Empresa de Entregas.AssemblyInfoInputs.cache
+C:\Users\allan\source\repos\Empresa de Entregas\Empresa de Entregas\obj\Debug\net8.0\Empresa de Entregas.AssemblyInfo.cs
+C:\Users\allan\source\repos\Empresa de Entregas\Empresa de Entregas\obj\Debug\net8.0\Empresa de Entregas.csproj.CoreCompileInputs.cache

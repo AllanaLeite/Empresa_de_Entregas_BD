@@ -1,0 +1,258 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\allan\\source\\repos\\Empresa de Entregas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{40DB1A9D-19B2-4861-A9A0-B1122126D086}|Empresa de Entregas\\Empresa de Entregas.csproj|c:\\users\\allan\\source\\repos\\empresa de entregas\\empresa de entregas\\controlmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40DB1A9D-19B2-4861-A9A0-B1122126D086}|Empresa de Entregas\\Empresa de Entregas.csproj|solutionrelative:empresa de entregas\\controlmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40DB1A9D-19B2-4861-A9A0-B1122126D086}|Empresa de Entregas\\Empresa de Entregas.csproj|c:\\users\\allan\\source\\repos\\empresa de entregas\\empresa de entregas\\daoencomenda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40DB1A9D-19B2-4861-A9A0-B1122126D086}|Empresa de Entregas\\Empresa de Entregas.csproj|solutionrelative:empresa de entregas\\daoencomenda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40DB1A9D-19B2-4861-A9A0-B1122126D086}|Empresa de Entregas\\Empresa de Entregas.csproj|c:\\users\\allan\\source\\repos\\empresa de entregas\\empresa de entregas\\controlveiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40DB1A9D-19B2-4861-A9A0-B1122126D086}|Empresa de Entregas\\Empresa de Entregas.csproj|solutionrelative:empresa de entregas\\controlveiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40DB1A9D-19B2-4861-A9A0-B1122126D086}|Empresa de Entregas\\Empresa de Entregas.csproj|c:\\users\\allan\\source\\repos\\empresa de entregas\\empresa de entregas\\daoentregador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40DB1A9D-19B2-4861-A9A0-B1122126D086}|Empresa de Entregas\\Empresa de Entregas.csproj|solutionrelative:empresa de entregas\\daoentregador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40DB1A9D-19B2-4861-A9A0-B1122126D086}|Empresa de Entregas\\Empresa de Entregas.csproj|c:\\users\\allan\\source\\repos\\empresa de entregas\\empresa de entregas\\daoendereco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40DB1A9D-19B2-4861-A9A0-B1122126D086}|Empresa de Entregas\\Empresa de Entregas.csproj|solutionrelative:empresa de entregas\\daoendereco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40DB1A9D-19B2-4861-A9A0-B1122126D086}|Empresa de Entregas\\Empresa de Entregas.csproj|c:\\users\\allan\\source\\repos\\empresa de entregas\\empresa de entregas\\daocliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40DB1A9D-19B2-4861-A9A0-B1122126D086}|Empresa de Entregas\\Empresa de Entregas.csproj|solutionrelative:empresa de entregas\\daocliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40DB1A9D-19B2-4861-A9A0-B1122126D086}|Empresa de Entregas\\Empresa de Entregas.csproj|c:\\users\\allan\\source\\repos\\empresa de entregas\\empresa de entregas\\controlroteiro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40DB1A9D-19B2-4861-A9A0-B1122126D086}|Empresa de Entregas\\Empresa de Entregas.csproj|solutionrelative:empresa de entregas\\controlroteiro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40DB1A9D-19B2-4861-A9A0-B1122126D086}|Empresa de Entregas\\Empresa de Entregas.csproj|c:\\users\\allan\\source\\repos\\empresa de entregas\\empresa de entregas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40DB1A9D-19B2-4861-A9A0-B1122126D086}|Empresa de Entregas\\Empresa de Entregas.csproj|solutionrelative:empresa de entregas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40DB1A9D-19B2-4861-A9A0-B1122126D086}|Empresa de Entregas\\Empresa de Entregas.csproj|c:\\users\\allan\\source\\repos\\empresa de entregas\\empresa de entregas\\controlencomenda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40DB1A9D-19B2-4861-A9A0-B1122126D086}|Empresa de Entregas\\Empresa de Entregas.csproj|solutionrelative:empresa de entregas\\controlencomenda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40DB1A9D-19B2-4861-A9A0-B1122126D086}|Empresa de Entregas\\Empresa de Entregas.csproj|c:\\users\\allan\\source\\repos\\empresa de entregas\\empresa de entregas\\controlentregador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40DB1A9D-19B2-4861-A9A0-B1122126D086}|Empresa de Entregas\\Empresa de Entregas.csproj|solutionrelative:empresa de entregas\\controlentregador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40DB1A9D-19B2-4861-A9A0-B1122126D086}|Empresa de Entregas\\Empresa de Entregas.csproj|c:\\users\\allan\\source\\repos\\empresa de entregas\\empresa de entregas\\daoveiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40DB1A9D-19B2-4861-A9A0-B1122126D086}|Empresa de Entregas\\Empresa de Entregas.csproj|solutionrelative:empresa de entregas\\daoveiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40DB1A9D-19B2-4861-A9A0-B1122126D086}|Empresa de Entregas\\Empresa de Entregas.csproj|c:\\users\\allan\\source\\repos\\empresa de entregas\\empresa de entregas\\controlendereco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40DB1A9D-19B2-4861-A9A0-B1122126D086}|Empresa de Entregas\\Empresa de Entregas.csproj|solutionrelative:empresa de entregas\\controlendereco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40DB1A9D-19B2-4861-A9A0-B1122126D086}|Empresa de Entregas\\Empresa de Entregas.csproj|c:\\users\\allan\\source\\repos\\empresa de entregas\\empresa de entregas\\daoroteiro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40DB1A9D-19B2-4861-A9A0-B1122126D086}|Empresa de Entregas\\Empresa de Entregas.csproj|solutionrelative:empresa de entregas\\daoroteiro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40DB1A9D-19B2-4861-A9A0-B1122126D086}|Empresa de Entregas\\Empresa de Entregas.csproj|c:\\users\\allan\\source\\repos\\empresa de entregas\\empresa de entregas\\controlcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40DB1A9D-19B2-4861-A9A0-B1122126D086}|Empresa de Entregas\\Empresa de Entregas.csproj|solutionrelative:empresa de entregas\\controlcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ControlMenu.cs",
+              "DocumentMoniker": "C:\\Users\\allan\\source\\repos\\Empresa de Entregas\\Empresa de Entregas\\ControlMenu.cs",
+              "RelativeDocumentMoniker": "Empresa de Entregas\\ControlMenu.cs",
+              "ToolTip": "C:\\Users\\allan\\source\\repos\\Empresa de Entregas\\Empresa de Entregas\\ControlMenu.cs",
+              "RelativeToolTip": "Empresa de Entregas\\ControlMenu.cs",
+              "ViewState": "AgIAAIgAAAAAAAAAAAAkwKwAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T00:25:04.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DAOEncomenda.cs",
+              "DocumentMoniker": "C:\\Users\\allan\\source\\repos\\Empresa de Entregas\\Empresa de Entregas\\DAOEncomenda.cs",
+              "RelativeDocumentMoniker": "Empresa de Entregas\\DAOEncomenda.cs",
+              "ToolTip": "C:\\Users\\allan\\source\\repos\\Empresa de Entregas\\Empresa de Entregas\\DAOEncomenda.cs",
+              "RelativeToolTip": "Empresa de Entregas\\DAOEncomenda.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAgwAcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T00:09:38.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ControlRoteiro.cs",
+              "DocumentMoniker": "C:\\Users\\allan\\source\\repos\\Empresa de Entregas\\Empresa de Entregas\\ControlRoteiro.cs",
+              "RelativeDocumentMoniker": "Empresa de Entregas\\ControlRoteiro.cs",
+              "ToolTip": "C:\\Users\\allan\\source\\repos\\Empresa de Entregas\\Empresa de Entregas\\ControlRoteiro.cs",
+              "RelativeToolTip": "Empresa de Entregas\\ControlRoteiro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T23:53:12.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DAOCliente.cs",
+              "DocumentMoniker": "C:\\Users\\allan\\source\\repos\\Empresa de Entregas\\Empresa de Entregas\\DAOCliente.cs",
+              "RelativeDocumentMoniker": "Empresa de Entregas\\DAOCliente.cs",
+              "ToolTip": "C:\\Users\\allan\\source\\repos\\Empresa de Entregas\\Empresa de Entregas\\DAOCliente.cs",
+              "RelativeToolTip": "Empresa de Entregas\\DAOCliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T23:49:02.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DAOEndereco.cs",
+              "DocumentMoniker": "C:\\Users\\allan\\source\\repos\\Empresa de Entregas\\Empresa de Entregas\\DAOEndereco.cs",
+              "RelativeDocumentMoniker": "Empresa de Entregas\\DAOEndereco.cs",
+              "ToolTip": "C:\\Users\\allan\\source\\repos\\Empresa de Entregas\\Empresa de Entregas\\DAOEndereco.cs",
+              "RelativeToolTip": "Empresa de Entregas\\DAOEndereco.cs",
+              "ViewState": "AgIAAJ4AAAAAAAAAAAAswKIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T23:43:46.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DAOEntregador.cs",
+              "DocumentMoniker": "C:\\Users\\allan\\source\\repos\\Empresa de Entregas\\Empresa de Entregas\\DAOEntregador.cs",
+              "RelativeDocumentMoniker": "Empresa de Entregas\\DAOEntregador.cs",
+              "ToolTip": "C:\\Users\\allan\\source\\repos\\Empresa de Entregas\\Empresa de Entregas\\DAOEntregador.cs",
+              "RelativeToolTip": "Empresa de Entregas\\DAOEntregador.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T23:54:51.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\allan\\source\\repos\\Empresa de Entregas\\Empresa de Entregas\\Program.cs",
+              "RelativeDocumentMoniker": "Empresa de Entregas\\Program.cs",
+              "ToolTip": "C:\\Users\\allan\\source\\repos\\Empresa de Entregas\\Empresa de Entregas\\Program.cs",
+              "RelativeToolTip": "Empresa de Entregas\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T23:40:51.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ControlEncomenda.cs",
+              "DocumentMoniker": "C:\\Users\\allan\\source\\repos\\Empresa de Entregas\\Empresa de Entregas\\ControlEncomenda.cs",
+              "RelativeDocumentMoniker": "Empresa de Entregas\\ControlEncomenda.cs",
+              "ToolTip": "C:\\Users\\allan\\source\\repos\\Empresa de Entregas\\Empresa de Entregas\\ControlEncomenda.cs",
+              "RelativeToolTip": "Empresa de Entregas\\ControlEncomenda.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T00:11:30.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DAOVeiculo.cs",
+              "DocumentMoniker": "C:\\Users\\allan\\source\\repos\\Empresa de Entregas\\Empresa de Entregas\\DAOVeiculo.cs",
+              "RelativeDocumentMoniker": "Empresa de Entregas\\DAOVeiculo.cs",
+              "ToolTip": "C:\\Users\\allan\\source\\repos\\Empresa de Entregas\\Empresa de Entregas\\DAOVeiculo.cs",
+              "RelativeToolTip": "Empresa de Entregas\\DAOVeiculo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T00:07:33.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DAORoteiro.cs",
+              "DocumentMoniker": "C:\\Users\\allan\\source\\repos\\Empresa de Entregas\\Empresa de Entregas\\DAORoteiro.cs",
+              "RelativeDocumentMoniker": "Empresa de Entregas\\DAORoteiro.cs",
+              "ToolTip": "C:\\Users\\allan\\source\\repos\\Empresa de Entregas\\Empresa de Entregas\\DAORoteiro.cs",
+              "RelativeToolTip": "Empresa de Entregas\\DAORoteiro.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T23:51:43.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ControlEntregador.cs",
+              "DocumentMoniker": "C:\\Users\\allan\\source\\repos\\Empresa de Entregas\\Empresa de Entregas\\ControlEntregador.cs",
+              "RelativeDocumentMoniker": "Empresa de Entregas\\ControlEntregador.cs",
+              "ToolTip": "C:\\Users\\allan\\source\\repos\\Empresa de Entregas\\Empresa de Entregas\\ControlEntregador.cs",
+              "RelativeToolTip": "Empresa de Entregas\\ControlEntregador.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T00:05:56.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ControlVeiculo.cs",
+              "DocumentMoniker": "C:\\Users\\allan\\source\\repos\\Empresa de Entregas\\Empresa de Entregas\\ControlVeiculo.cs",
+              "RelativeDocumentMoniker": "Empresa de Entregas\\ControlVeiculo.cs",
+              "ToolTip": "C:\\Users\\allan\\source\\repos\\Empresa de Entregas\\Empresa de Entregas\\ControlVeiculo.cs",
+              "RelativeToolTip": "Empresa de Entregas\\ControlVeiculo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T00:08:27.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ControlEndereco.cs",
+              "DocumentMoniker": "C:\\Users\\allan\\source\\repos\\Empresa de Entregas\\Empresa de Entregas\\ControlEndereco.cs",
+              "RelativeDocumentMoniker": "Empresa de Entregas\\ControlEndereco.cs",
+              "ToolTip": "C:\\Users\\allan\\source\\repos\\Empresa de Entregas\\Empresa de Entregas\\ControlEndereco.cs",
+              "RelativeToolTip": "Empresa de Entregas\\ControlEndereco.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T23:46:03.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ControlCliente.cs",
+              "DocumentMoniker": "C:\\Users\\allan\\source\\repos\\Empresa de Entregas\\Empresa de Entregas\\ControlCliente.cs",
+              "RelativeDocumentMoniker": "Empresa de Entregas\\ControlCliente.cs",
+              "ToolTip": "C:\\Users\\allan\\source\\repos\\Empresa de Entregas\\Empresa de Entregas\\ControlCliente.cs",
+              "RelativeToolTip": "Empresa de Entregas\\ControlCliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T23:50:21.186Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
