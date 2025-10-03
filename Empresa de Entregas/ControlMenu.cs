@@ -1,4 +1,9 @@
 ﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
 
 namespace EmpresaDeEncomendas
 {
@@ -28,15 +33,7 @@ namespace EmpresaDeEncomendas
 
             while (opcao != 0)
             {
-                Console.WriteLine("\nMENU PRINCIPAL");
-                Console.WriteLine("1. Endereços");
-                Console.WriteLine("2. Clientes");
-                Console.WriteLine("3. Roteiros");
-                Console.WriteLine("4. Entregadores");
-                Console.WriteLine("5. Veículos");
-                Console.WriteLine("6. Encomendas");
-                Console.WriteLine("0. Sair");
-                Console.Write("Escolha uma opção: ");
+                Console.WriteLine("\nMENU PRINCIPAl \n\n1. Endereços\n2. Clientes\n3. Roteiros\n4. Entregadores\n5. Veículos\n6. Encomendas\n0. Sair\n\nEscolha uma das opções acima: ");
                 opcao = Convert.ToInt32(Console.ReadLine());
 
                 switch (opcao)
@@ -68,19 +65,14 @@ namespace EmpresaDeEncomendas
             }
         }
 
-        //--- MENUS INDIVIDUAIS ---//
+        // MENUS INDIVIDUAIS //
         private void MenuEndereco()
         {
             int opc = -1;
             while (opc != 0)
             {
-                Console.WriteLine("\nENDEREÇOS");
-                Console.WriteLine("1. Inserir");
-                Console.WriteLine("2. Listar");
-                Console.WriteLine("3. Consultar por código");
-                Console.WriteLine("4. Atualizar");
-                Console.WriteLine("5. Excluir");
-                Console.WriteLine("0. Voltar");
+                Console.WriteLine("\nENDEREÇOS \n\n1. Inserir\n2. Listar\n3. Consultar por Código\n4. Atualizar\n5. Excluir\n0. Voltar\n\n Escolha uma das opções acima: ");
+                
                 opc = Convert.ToInt32(Console.ReadLine());
 
                 switch (opc)
@@ -114,13 +106,8 @@ namespace EmpresaDeEncomendas
             int opc = -1;
             while (opc != 0)
             {
-                Console.WriteLine("\nCLIENTES");
-                Console.WriteLine("1. Inserir");
-                Console.WriteLine("2. Listar");
-                Console.WriteLine("3. Consultar por código");
-                Console.WriteLine("4. Atualizar");
-                Console.WriteLine("5. Excluir");
-                Console.WriteLine("0. Voltar");
+                Console.WriteLine("\nCLIENTES \n\n1. Inserir\n2. Listar\n3. Consultar por Código\n4. Atualizar\n5. Excluir\n0. Voltar\n\n Escolha uma das opções acima: ");
+
                 opc = Convert.ToInt32(Console.ReadLine());
 
                 switch (opc)
@@ -153,13 +140,8 @@ namespace EmpresaDeEncomendas
             int opc = -1;
             while (opc != 0)
             {
-                Console.WriteLine("\nROTEIROS");
-                Console.WriteLine("1. Inserir");
-                Console.WriteLine("2. Listar");
-                Console.WriteLine("3. Consultar por código");
-                Console.WriteLine("4. Atualizar");
-                Console.WriteLine("5. Excluir");
-                Console.WriteLine("0. Voltar");
+                Console.WriteLine("\nROTEIRO \n\n1. Inserir\n2. Listar\n3. Consultar por Código\n4. Atualizar\n5. Excluir\n0. Voltar\n\n Escolha uma das opções acima: ");
+
                 opc = Convert.ToInt32(Console.ReadLine());
 
                 switch (opc)
@@ -190,13 +172,8 @@ namespace EmpresaDeEncomendas
             int opc = -1;
             while (opc != 0)
             {
-                Console.WriteLine("\nENTREGADORES");
-                Console.WriteLine("1. Inserir");
-                Console.WriteLine("2. Listar");
-                Console.WriteLine("3. Consultar por código");
-                Console.WriteLine("4. Atualizar");
-                Console.WriteLine("5. Excluir");
-                Console.WriteLine("0. Voltar");
+                Console.WriteLine("\nENTREGADORES \n\n1. Inserir\n2. Listar\n3. Consultar por Código\n4. Atualizar\n5. Excluir\n0. Voltar\n\n Escolha uma das opções acima: ");
+
                 opc = Convert.ToInt32(Console.ReadLine());
 
                 switch (opc)
@@ -228,13 +205,8 @@ namespace EmpresaDeEncomendas
             int opc = -1;
             while (opc != 0)
             {
-                Console.WriteLine("\n VEÍCULOS");
-                Console.WriteLine("1. Inserir");
-                Console.WriteLine("2. Listar");
-                Console.WriteLine("3. Consultar por código");
-                Console.WriteLine("4. Atualizar");
-                Console.WriteLine("5. Excluir");
-                Console.WriteLine("0. Voltar");
+                Console.WriteLine("\nVEÍCULOS \n\n1. Inserir\n2. Listar\n3. Consultar por Código\n4. Atualizar\n5. Excluir\n0. Voltar\n\n Escolha uma das opções acima: ");
+
                 opc = Convert.ToInt32(Console.ReadLine());
 
                 switch (opc)
@@ -266,13 +238,8 @@ namespace EmpresaDeEncomendas
             int opc = -1;
             while (opc != 0)
             {
-                Console.WriteLine("\nENCOMENDAS");
-                Console.WriteLine("1. Inserir");
-                Console.WriteLine("2. Listar");
-                Console.WriteLine("3. Consultar por código");
-                Console.WriteLine("4. Atualizar");
-                Console.WriteLine("5. Excluir");
-                Console.WriteLine("0. Voltar");
+                Console.WriteLine("\nENCOMENDAS \n\n1. Inserir\n2. Listar\n3. Consultar por Código\n4. Atualizar\n5. Excluir\n0. Voltar\n\n Escolha uma das opções acima: ");
+
                 opc = Convert.ToInt32(Console.ReadLine());
 
                 switch (opc)

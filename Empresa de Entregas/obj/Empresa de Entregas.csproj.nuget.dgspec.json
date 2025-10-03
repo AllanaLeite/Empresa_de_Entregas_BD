@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\allan\\source\\repos\\Empresa de Entregas\\Empresa de Entregas\\Empresa de Entregas.csproj": {}
+    "C:\\Users\\Allana.sleite\\source\\repos\\Empresa-de-Entregas_BD\\Empresa de Entregas\\Empresa de Entregas.csproj": {}
   },
   "projects": {
-    "C:\\Users\\allan\\source\\repos\\Empresa de Entregas\\Empresa de Entregas\\Empresa de Entregas.csproj": {
+    "C:\\Users\\Allana.sleite\\source\\repos\\Empresa-de-Entregas_BD\\Empresa de Entregas\\Empresa de Entregas.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\allan\\source\\repos\\Empresa de Entregas\\Empresa de Entregas\\Empresa de Entregas.csproj",
+        "projectUniqueName": "C:\\Users\\Allana.sleite\\source\\repos\\Empresa-de-Entregas_BD\\Empresa de Entregas\\Empresa de Entregas.csproj",
         "projectName": "Empresa de Entregas",
-        "projectPath": "C:\\Users\\allan\\source\\repos\\Empresa de Entregas\\Empresa de Entregas\\Empresa de Entregas.csproj",
-        "packagesPath": "C:\\Users\\allan\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\allan\\source\\repos\\Empresa de Entregas\\Empresa de Entregas\\obj\\",
+        "projectPath": "C:\\Users\\Allana.sleite\\source\\repos\\Empresa-de-Entregas_BD\\Empresa de Entregas\\Empresa de Entregas.csproj",
+        "packagesPath": "C:\\Users\\Allana.sleite\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Allana.sleite\\Source\\Repos\\Empresa-de-Entregas_BD\\Empresa de Entregas\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\allan\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Allana.sleite\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -50,6 +50,12 @@
       "frameworks": {
         "net8.0": {
           "targetAlias": "net8.0",
+          "dependencies": {
+            "MySql.Data": {
+              "target": "Package",
+              "version": "[9.4.0, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",
@@ -66,7 +72,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

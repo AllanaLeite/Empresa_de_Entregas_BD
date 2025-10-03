@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Empresa de Entregas")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+72c86d6addea5e200531b1d19f8aab1bdd03695a")]
 [assembly: System.Reflection.AssemblyProductAttribute("Empresa de Entregas")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Empresa de Entregas")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
